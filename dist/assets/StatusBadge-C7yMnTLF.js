@@ -1,0 +1,1 @@
+import{l as r,j as t}from"./index-CWXqdAMA.js";import{r as n}from"./react-vendor-CbFvfNFi.js";const m=n.memo(function({status:a,showDot:s=!0}){const e=r(a);return t.jsxs("span",{className:`badge badge--${e}`,children:[s&&t.jsx("span",{className:"badge-dot","aria-hidden":"true"}),a||"UNKNOWN"]})});export{m as S};
